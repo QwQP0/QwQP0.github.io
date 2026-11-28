@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "alg": "RS256",
+      "e": "AQAB",
+      "kid": "aether-master-key-01",
+      "kty": "RSA",
+      "n": "2AJbGYoPlDF8WgWk-dAQlXuz-F1ERakqWEZkfhrpo841p3IiQdQb9BvcCdYWFV5nxv2dANSdmoXvyNz9SVQGrKFXwQqoHKipQAnUYREFJI3rorYfRvHmCCzWIrAsf6kCQkrUEe7GxdIqbpiURxmUZ9Yk2TzaCxuVom5n8PcfjhExcdksV1QU-tRKc9w-lk1rr0BIf6fNyqrgl15kapp73svkvfXnNkCx6Mrq1ddHU5uebJ39iGXqsUlB60rqM-WZTKTwySpaBXjSgw6qIWxw4PcGua_kQJ4tMlhq_UJFE011wsSUBophrC8ynYTkj_YoPqnLgi1lfjI-9JHp4Tf0Ow",
+      "use": "sig"
+    }
+  ]
+}
