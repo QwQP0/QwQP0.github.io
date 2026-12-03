@@ -21,7 +21,10 @@
       " - [GHSA-37p6-x463-m62x](https://github.com/opf/openproject/security/advisories/GHSA-37p6-x463-m62x)",
       "Finder",
       " - [GHSA-vhfq-8mwf-g79w](https://github.com/opf/openproject/security/advisories/GHSA-vhfq-8mwf-g79w)",
-      " - [GHSA-fv8m-h8hc-57gq](https://github.com/opf/openproject/security/advisories/GHSA-fv8m-h8hc-57gq)"
+      " - [GHSA-fv8m-h8hc-57gq](https://github.com/opf/openproject/security/advisories/GHSA-fv8m-h8hc-57gq)",
+      " - [GHSA-5qfr-cpv9-23fw](https://github.com/opf/openproject/security/advisories/GHSA-5qfr-cpv9-23fw)",
+      " - [GHSA-vhcm-j4w9-7rr4](https://github.com/opf/openproject/security/advisories/GHSA-vhcm-j4w9-7rr4)",
+      " - [GHSA-wc93-w836-rgxm](https://github.com/opf/openproject/security/advisories/GHSA-wc93-w836-rgxm)"
     ],
     "start": "2026.05",
     "end" : "2026.06",
