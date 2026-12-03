@@ -29,6 +29,6 @@
     "start": "2026.05",
     "end" : "2026.06",
     "highlight": false,
-    "tags": ["CVE", "OpenSource"]
+    "tags": ["CVE", "OpenSource", "Vulnerability Analysis"]
   }
 }
