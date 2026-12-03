@@ -17,10 +17,11 @@
   },
   "ACDC 2026": {
     "desc": "Team: SHASHASHAK",
-    "tags": ["CTF", "Jeopardy", "KoTH"],
+    "tags": ["CTF", "Jeopardy", "KoTH", "A&D", "AI"],
     "highlight": true,
     "achv": [
-      {"desc": "Quals", "rank": "10위", "date": "2026.10.31"}
+      {"desc": "Quals", "rank": "10위", "date": "2026.10.31"},
+      {"desc": "Final", "rank": "6+", "date": "2026.12.01"}
     ]
   },
   "HITCON CTF 2026": {
